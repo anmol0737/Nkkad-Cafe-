@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nukkad Cafe is a street-style cafe in Anand Nagar, Nanded. Kulhad chai, misal pav, vada pav, cold coffee and late-evening bites.">
+<meta name="theme-color" content="#4F5B34">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nukkad Cafe | Street-style cafe in Anand Nagar, Nanded">
+<meta property="og:description" content="Nukkad Cafe is a street-style cafe in Anand Nagar, Nanded. Kulhad chai, misal pav, vada pav, cold coffee and late-evening bites.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2231%22%20fill%3D%22%23B5522B%22/%3E%3Cpath%20d%3D%22M26%2021q-3-4%200-8t0-7M32%2021q-3-4%200-9t0-8M38%2021q-3-4%200-8t0-7%22%20fill%3D%22none%22%20stroke%3D%22%23EFE5D0%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M16%2028H48L43%2048Q42.4%2052%2038%2052H26Q21.6%2052%2021%2048Z%22%20fill%3D%22%23EFE5D0%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2228%22%20rx%3D%2216%22%20ry%3D%223.4%22%20fill%3D%22%232F3820%22/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Nukkad Cafe","telephone":"+919763844800","servesCuisine":["Indian street food","Chai","Coffee"],"address":{"@type":"PostalAddress","addressLocality":"Anand Nagar, Nanded","addressRegion":"Maharashtra","addressCountry":"IN"},"sameAs":["https://www.instagram.com/nukkadcafe26/"]}
+</script>
+<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Nukkad Cafe</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+/* Layout: full-width bands (hero, menu, story, visit, footer), each with a centered 1120px inner wrapper. Palette is three earthy tones only: sand, olive, clay, plus their shades. Signage-style condensed display type over a plain humanist body. */
+:root {
+  --sand: #EFE5D0;
+  --olive: #4F5B34;
+  --olive-deep: #2F3820;
+  --clay: #B5522B;
+  --clay-bright: #D8693B;
+
+  --bg: #EFE5D0;
+  --bg-alt: #E6D9BD;
+  --fg: #252817;
+  --muted: #5C5D45;
+  --accent: #B5522B;
+  --on-accent: #FBF5E8;
+  --panel: #4F5B34;
+  --on-panel: #EFE5D0;
+  --footer: #2F3820;
+  --line: rgba(37, 40, 23, .2);
+  --dot-open: #6F8A2F;
+
+  --display: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+  --body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1C1F12; --bg-alt: #252918; --fg: #EFE5D0; --muted: #B5AE93; --accent: #D8693B; --on-accent: #1C1308;
+    --panel: #2E3620; --on-panel: #EFE5D0; --footer: #141709; --line: rgba(239, 229, 208, .18); --dot-open: #9DBB4A;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1C1F12; --bg-alt: #252918; --fg: #EFE5D0; --muted: #B5AE93; --accent: #D8693B; --on-accent: #1C1308;
+  --panel: #2E3620; --on-panel: #EFE5D0; --footer: #141709; --line: rgba(239, 229, 208, .18); --dot-open: #9DBB4A;
+  color-scheme: dark;
+}
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.6; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.in { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* header */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; padding-block: 18px; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.logo svg { width: 46px; height: 46px; flex: none; display: block; }
+.logo .word { display: flex; flex-direction: column; line-height: 1; }
+.logo .word b { font-family: var(--display); font-weight: 800; font-size: 1.85rem; letter-spacing: .08em; text-transform: uppercase; }
+.logo .word span { margin-top: 5px; font-size: .6rem; font-weight: 700; letter-spacing: .32em; text-transform: uppercase; color: var(--muted); }
+nav { display: flex; gap: 8px 26px; flex-wrap: wrap; }
+nav a { font-family: var(--display); font-weight: 700; font-size: 1.05rem; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; padding-block: 4px; border-bottom: 2px solid transparent; }
+nav a:hover { border-bottom-color: var(--accent); }
+
+/* hero */
+.hero { padding-block: 28px 64px; }
+.hero .in { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 40px; align-items: center; }
+.eyebrow { margin: 0 0 14px; font-size: .78rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+h1 { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(3rem, 9vw, 5.6rem); line-height: .92; letter-spacing: .01em; text-transform: uppercase; text-wrap: balance; }
+h1 em { display: block; font-style: normal; color: var(--accent); }
+.lead { margin: 22px 0 0; max-width: 44ch; font-size: 1.08rem; color: var(--muted); }
+.cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 700; font-size: 1.1rem; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; padding: 12px 26px; border-radius: 6px; border: 2px solid var(--accent); background: var(--accent); color: var(--on-accent); cursor: pointer; }
+.btn:hover { filter: brightness(1.08); }
+.btn.ghost { background: transparent; color: var(--fg); border-color: var(--fg); }
+.btn.ghost:hover { filter: none; background: var(--fg); color: var(--bg); }
+.facts { display: flex; gap: 10px 26px; flex-wrap: wrap; margin: 30px 0 0; padding: 0; list-style: none; font-size: .95rem; }
+.facts li { display: flex; align-items: center; gap: 9px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: var(--muted); flex: none; }
+.dot.open { background: var(--dot-open); box-shadow: 0 0 0 4px rgba(111, 138, 47, .22); }
+.stall { width: 100%; height: auto; display: block; border-radius: 18px; }
+.stall .s-bg { fill: var(--panel); }
+.stall .s-clay { fill: var(--clay); }
+.stall .s-bright { fill: var(--clay-bright); }
+.stall .s-sand { fill: var(--sand); }
+.stall .s-dark { fill: var(--olive-deep); }
+.stall .s-line { fill: none; stroke: var(--sand); stroke-width: 3; stroke-linecap: round; opacity: .6; }
+.stall .s-text { font-family: var(--display); font-weight: 800; font-size: 28px; letter-spacing: .14em; fill: var(--clay); }
+
+/* sections */
+section { scroll-margin-top: 8px; }
+
+/* gallery: bento of illustrated scenes, one 2x2 hero tile and four squares */
+.gallery { padding-block: 8px 72px; }
+.bento { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.tile { position: relative; margin: 0; aspect-ratio: 1; border-radius: 16px; overflow: hidden; background: var(--bg-alt); }
+.tile.big { grid-column: span 2; grid-row: span 2; }
+.tile svg { display: block; width: 100%; height: 100%; }
+.tile figcaption { position: absolute; left: 12px; bottom: 12px; max-width: calc(100% - 24px); padding: 5px 13px; border-radius: 999px; background: rgba(28, 31, 18, .74); color: #EFE5D0; font-family: var(--display); font-weight: 700; font-size: .95rem; letter-spacing: .12em; text-transform: uppercase; }
+@media (max-width: 820px) { .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gallery { padding-bottom: 52px; } }
+.menu { background: var(--bg-alt); padding-block: 68px; }
+.head { max-width: 620px; margin-bottom: 34px; }
+h2 { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(2.1rem, 5.5vw, 3.4rem); line-height: .98; text-transform: uppercase; text-wrap: balance; }
+.head p { margin: 14px 0 0; color: var(--muted); }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 20px; align-items: start; }
+.card { background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px; padding: 22px 22px 10px; min-width: 0; }
+.card h3 { margin: 0 0 6px; font-family: var(--display); font-weight: 700; font-size: 1.6rem; letter-spacing: .08em; text-transform: uppercase; }
+.item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1px 14px; padding: 12px 0; border-top: 1px dashed var(--line); }
+.item .n { font-weight: 700; }
+.item .p { font-family: var(--display); font-weight: 700; font-size: 1.15rem; letter-spacing: .04em; font-variant-numeric: tabular-nums; }
+.item .d { grid-column: 1 / -1; font-size: .88rem; color: var(--muted); }
+.tag { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: .6rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; vertical-align: middle; }
+
+.story { background: var(--panel); color: var(--on-panel); padding-block: 72px; }
+.story .in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px 56px; align-items: start; }
+.story p { margin: 0; font-size: 1.08rem; max-width: 52ch; opacity: .92; }
+.points { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 24px; margin-top: 12px; }
+.point { border-top: 1.5px solid rgba(239, 229, 208, .35); padding-top: 14px; }
+.point h3 { margin: 0 0 4px; font-family: var(--display); font-weight: 700; font-size: 1.5rem; letter-spacing: .08em; text-transform: uppercase; }
+.point p { font-size: .95rem; opacity: .85; }
+
+.visit { padding-block: 68px; }
+.visit .in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.box { background: var(--bg-alt); border-radius: 12px; padding: 26px; min-width: 0; }
+.box h3 { margin: 0 0 14px; font-family: var(--display); font-weight: 700; font-size: 1.6rem; letter-spacing: .08em; text-transform: uppercase; }
+.row { display: flex; align-items: center; gap: 10px 14px; flex-wrap: wrap; padding-block: 10px; border-top: 1px dashed var(--line); }
+.row:first-of-type { border-top: 0; }
+.row .k { flex: 0 0 92px; font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.row .v { min-width: 0; flex: 1 1 160px; }
+.copy { font: inherit; font-size: .8rem; font-weight: 700; color: var(--fg); background: transparent; border: 1.5px solid var(--fg); border-radius: 6px; padding: 4px 12px; cursor: pointer; }
+.copy:hover { background: var(--fg); color: var(--bg); }
+.hours { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1; text-transform: uppercase; }
+.hours small { display: block; margin-top: 10px; font-family: var(--body); font-weight: 400; font-size: .95rem; text-transform: none; color: var(--muted); }
+.status { margin-top: 18px; display: flex; align-items: center; gap: 10px; font-weight: 700; }
+
+footer { background: var(--footer); color: #EFE5D0; padding-block: 34px; }
+footer .in { display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap; }
+footer .logo .word span { color: rgba(239, 229, 208, .7); }
+footer p { margin: 0; font-size: .85rem; opacity: .75; }
+
+@media (max-width: 820px) {
+  .hero .in, .story .in, .visit .in { grid-template-columns: minmax(0, 1fr); }
+  .hero { padding-bottom: 48px; }
+  .menu, .visit, .story { padding-block: 52px; }
+}
+</style>
+</head>
+<body>
+
+
+<header>
+  <div class="in top">
+    <a class="logo" href="#top" aria-label="Nukkad Cafe, home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="31" style="fill:var(--accent)"/>
+        <path d="M26 21q-3-4 0-8t0-7M32 21q-3-4 0-9t0-8M38 21q-3-4 0-8t0-7" style="fill:none;stroke:#EFE5D0;stroke-width:2.6;stroke-linecap:round"/>
+        <path d="M16 28H48L43 48Q42.4 52 38 52H26Q21.6 52 21 48Z" style="fill:#EFE5D0"/>
+        <ellipse cx="32" cy="28" rx="16" ry="3.4" style="fill:#2F3820"/>
+        <path d="M18.4 38H45.6L45 42H19Z" style="fill:var(--accent)"/>
+      </svg>
+      <span class="word"><b>Nukkad</b><span>Street Cafe</span></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#story">Story</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="in">
+      <div>
+        <p class="eyebrow">Street-style cafe &middot; Anand Nagar, Nanded</p>
+        <h1>Chai on the corner. <em>Taste of the street.</em></h1>
+        <p class="lead">Kulhad chai, misal pav and late-evening bites, served the way the neighbourhood likes them: hot, quick and without fuss.</p>
+        <div class="cta">
+          <a class="btn" href="#menu">See the menu</a>
+          <a class="btn ghost" href="#visit">Find us</a>
+        </div>
+        <ul class="facts">
+          <li><span class="dot" id="dot"></span><span id="statusText">Open daily, 4:00 PM to 11:30 PM</span></li>
+          <li>Kulhad chai from &#8377;20</li>
+        </ul>
+      </div>
+
+      <svg class="stall" viewBox="0 0 520 420" role="img" aria-label="Illustration of a street cafe stall with a striped awning, a kettle, three clay cups of chai and a plate of pav">
+        <rect class="s-bg" width="520" height="420"/>
+        <rect class="s-dark" x="48" y="58" width="7" height="236"/>
+        <rect class="s-dark" x="465" y="58" width="7" height="236"/>
+        <path class="s-clay" d="M40 54h55v44a27.5 27.5 0 0 1-55 0z"/>
+        <path class="s-sand" d="M95 54h55v44a27.5 27.5 0 0 1-55 0z"/>
+        <path class="s-clay" d="M150 54h55v44a27.5 27.5 0 0 1-55 0z"/>
+        <path class="s-sand" d="M205 54h55v44a27.5 27.5 0 0 1-55 0z"/>
+        <path class="s-clay" d="M260 54h55v44a27.5 27.5 0 0 1-55 0z"/>
+        <path class="s-sand" d="M315 54h55v44a27.5 27.5 0 0 1-55 0z"/>
+        <path class="s-clay" d="M370 54h55v44a27.5 27.5 0 0 1-55 0z"/>
+        <path class="s-sand" d="M425 54h55v44a27.5 27.5 0 0 1-55 0z"/>
+        <rect class="s-dark" x="30" y="42" width="460" height="16" rx="5"/>
+
+        <path class="s-line" d="M225 118V152M295 118V152" style="opacity:.8;stroke-width:2"/>
+        <rect class="s-sand" x="190" y="152" width="140" height="44" rx="6"/>
+        <rect x="196" y="158" width="128" height="32" rx="3" style="fill:none;stroke:var(--clay);stroke-width:1.5"/>
+        <text class="s-text" x="260" y="182" text-anchor="middle">NUKKAD</text>
+
+        <rect class="s-clay" x="30" y="300" width="460" height="96" rx="10"/>
+        <g style="fill:none;stroke:#EFE5D0;stroke-width:1.5;opacity:.35">
+          <rect x="52" y="322" width="120" height="52" rx="6"/>
+          <rect x="200" y="322" width="120" height="52" rx="6"/>
+          <rect x="348" y="322" width="120" height="52" rx="6"/>
+        </g>
+        <rect class="s-sand" x="22" y="290" width="476" height="16" rx="6"/>
+
+        <g transform="translate(60 0)">
+          <path class="s-dark" d="M86 256q24-2 30-26l-9-3q-4 16-21 19z"/>
+          <path d="M10 252q-26 2-22 28q3 8 22 8" style="fill:none;stroke:var(--olive-deep);stroke-width:7;stroke-linecap:round"/>
+          <rect class="s-dark" x="10" y="236" width="76" height="54" rx="16"/>
+          <rect class="s-dark" x="26" y="228" width="44" height="10" rx="5"/>
+          <circle class="s-dark" cx="48" cy="223" r="5"/>
+          <rect class="s-clay" x="10" y="262" width="76" height="6"/>
+        </g>
+        <path class="s-line" d="M178 220q-7-8 0-16q7-8 0-16"/>
+
+        <g transform="translate(262 248)">
+          <path class="s-sand" d="M-21 0H21L16 36Q15 42 9 42H-9Q-15 42-16 36Z"/>
+          <ellipse class="s-bright" cx="0" cy="0" rx="21" ry="4.5"/>
+          <path class="s-clay" d="M-19 14H19L18 19H-18Z"/>
+          <path class="s-line" d="M-5 -10q-6-8 0-15q6-8 0-15"/>
+        </g>
+        <g transform="translate(322 248)">
+          <path class="s-sand" d="M-21 0H21L16 36Q15 42 9 42H-9Q-15 42-16 36Z"/>
+          <ellipse class="s-bright" cx="0" cy="0" rx="21" ry="4.5"/>
+          <path class="s-clay" d="M-19 14H19L18 19H-18Z"/>
+          <path class="s-line" d="M4 -10q-6-9 0-17q6-9 0-17"/>
+        </g>
+        <g transform="translate(382 248)">
+          <path class="s-sand" d="M-21 0H21L16 36Q15 42 9 42H-9Q-15 42-16 36Z"/>
+          <ellipse class="s-bright" cx="0" cy="0" rx="21" ry="4.5"/>
+          <path class="s-clay" d="M-19 14H19L18 19H-18Z"/>
+          <path class="s-line" d="M-3 -10q-6-8 0-14q6-8 0-14"/>
+        </g>
+
+        <ellipse class="s-sand" cx="452" cy="288" rx="36" ry="6"/>
+        <ellipse class="s-bright" cx="438" cy="277" rx="16" ry="12"/>
+        <ellipse class="s-bright" cx="466" cy="279" rx="15" ry="11"/>
+        <path d="M428 273q10-6 20 0M457 275q9-5 18 0" style="fill:none;stroke:#EFE5D0;stroke-width:2;stroke-linecap:round;opacity:.7"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="in">
+      <div class="head">
+        <h2>Golden hour at the corner</h2>
+        <p>Steam off the kettle, string lights coming on, plates straight off the tawa.</p>
+      </div>
+      <div class="bento">
+
+        <figure class="tile big">
+          <svg viewBox="0 0 400 400" role="img" aria-label="Illustration of the cafe stall at dusk under warm string lights">
+            <defs>
+              <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2F3820"/><stop offset=".45" stop-color="#8E4426"/><stop offset=".78" stop-color="#E0A06A"/><stop offset="1" stop-color="#EFE5D0"/>
+              </linearGradient>
+              <radialGradient id="gGlow">
+                <stop offset="0" stop-color="#FFE9B8" stop-opacity=".95"/><stop offset="1" stop-color="#FFE9B8" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="400" height="400" fill="url(#gSky)"/>
+            <circle cx="270" cy="236" r="44" fill="#EFE5D0" opacity=".9"/>
+            <path d="M0 262V232H34V214H62V240H96V222H128V246H160V228H196V250H236V236H268V218H302V244H340V226H372V248H400V262Z" fill="#4F5B34" opacity=".85"/>
+            <path d="M0 300V258H40V240H78V262H118V246H150V270H190V300ZM250 300V252H290V236H334V258H372V244H400V300Z" fill="#2F3820"/>
+            <g fill="#FFE2A8" opacity=".9"><rect x="48" y="248" width="6" height="8"/><rect x="62" y="248" width="6" height="8"/><rect x="124" y="254" width="6" height="8"/><rect x="296" y="246" width="6" height="8"/><rect x="318" y="246" width="6" height="8"/><rect x="346" y="262" width="6" height="8"/><rect x="380" y="256" width="6" height="8"/></g>
+            <rect y="300" width="400" height="100" fill="#1B1E10"/>
+            <ellipse cx="140" cy="332" rx="140" ry="28" fill="url(#gGlow)" opacity=".45"/>
+            <rect x="50" y="214" width="5" height="60" fill="#2F3820"/><rect x="225" y="214" width="5" height="60" fill="#2F3820"/>
+            <ellipse cx="140" cy="252" rx="100" ry="52" fill="url(#gGlow)" opacity=".85"/>
+            <rect x="40" y="272" width="200" height="46" rx="6" fill="#B5522B"/>
+            <rect x="34" y="266" width="212" height="10" rx="4" fill="#EFE5D0"/>
+            <g fill="#2F3820"><rect x="58" y="246" width="26" height="20" rx="6"/><rect x="64" y="240" width="14" height="6" rx="3"/></g>
+            <g fill="#EFE5D0"><path d="M120 252h14l-3 14h-8z"/><path d="M146 252h14l-3 14h-8z"/><path d="M172 252h14l-3 14h-8z"/></g>
+            <path d="M127 246q-4-6 0-11t0-9M153 246q-4-6 0-11t0-9M179 246q-4-6 0-11t0-9" fill="none" stroke="#FFE9B8" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+            <path fill="#B5522B" d="M40 200h25v22a12.5 12.5 0 0 1-25 0z"/><path fill="#EFE5D0" d="M65 200h25v22a12.5 12.5 0 0 1-25 0z"/>
+            <path fill="#B5522B" d="M90 200h25v22a12.5 12.5 0 0 1-25 0z"/><path fill="#EFE5D0" d="M115 200h25v22a12.5 12.5 0 0 1-25 0z"/>
+            <path fill="#B5522B" d="M140 200h25v22a12.5 12.5 0 0 1-25 0z"/><path fill="#EFE5D0" d="M165 200h25v22a12.5 12.5 0 0 1-25 0z"/>
+            <path fill="#B5522B" d="M190 200h25v22a12.5 12.5 0 0 1-25 0z"/><path fill="#EFE5D0" d="M215 200h25v22a12.5 12.5 0 0 1-25 0z"/>
+            <rect x="34" y="194" width="212" height="9" rx="3" fill="#2F3820"/>
+            <rect x="352" y="182" width="5" height="122" fill="#1B1E10"/>
+            <circle cx="354.5" cy="178" r="36" fill="url(#gGlow)" opacity=".7"/><circle cx="354.5" cy="178" r="7" fill="#FFF1CC"/>
+            <path d="M0 50Q200 110 400 50" fill="none" stroke="#2F3820" stroke-width="1.5"/>
+            <g>
+              <circle cx="40" cy="61" r="15" fill="url(#gGlow)"/><circle cx="40" cy="61" r="4.5" fill="#FFF1CC"/>
+              <circle cx="90" cy="71" r="15" fill="url(#gGlow)"/><circle cx="90" cy="71" r="4.5" fill="#FFF1CC"/>
+              <circle cx="140" cy="77" r="15" fill="url(#gGlow)"/><circle cx="140" cy="77" r="4.5" fill="#FFF1CC"/>
+              <circle cx="190" cy="80" r="15" fill="url(#gGlow)"/><circle cx="190" cy="80" r="4.5" fill="#FFF1CC"/>
+              <circle cx="240" cy="79" r="15" fill="url(#gGlow)"/><circle cx="240" cy="79" r="4.5" fill="#FFF1CC"/>
+              <circle cx="290" cy="74" r="15" fill="url(#gGlow)"/><circle cx="290" cy="74" r="4.5" fill="#FFF1CC"/>
+              <circle cx="340" cy="65" r="15" fill="url(#gGlow)"/><circle cx="340" cy="65" r="4.5" fill="#FFF1CC"/>
+              <circle cx="385" cy="54" r="15" fill="url(#gGlow)"/><circle cx="385" cy="54" r="4.5" fill="#FFF1CC"/>
+            </g>
+          </svg>
+          <figcaption>Evening at the stall</figcaption>
+        </figure>
+
+        <figure class="tile">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Illustration of a clay kulhad of steaming chai on a wooden counter">
+            <defs>
+              <linearGradient id="gChai" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3EAD7"/><stop offset="1" stop-color="#DCC79B"/></linearGradient>
+              <radialGradient id="gBk"><stop offset="0" stop-color="#4F5B34" stop-opacity=".35"/><stop offset="1" stop-color="#4F5B34" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="200" height="200" fill="url(#gChai)"/>
+            <circle cx="38" cy="46" r="28" fill="url(#gBk)"/><circle cx="170" cy="36" r="22" fill="url(#gBk)"/><circle cx="160" cy="98" r="14" fill="url(#gBk)"/>
+            <rect y="152" width="200" height="48" fill="#7A3E1F"/>
+            <path d="M0 152H200" stroke="#9A5430" stroke-width="3"/><path d="M0 170H200M0 186H200" stroke="#5E2F17" stroke-width="1.5"/>
+            <ellipse cx="100" cy="158" rx="48" ry="7" fill="#3A1D0E" opacity=".4"/>
+            <g opacity=".55" transform="translate(158 122) scale(.5)"><path d="M-40 0H40L32 74Q31 82 22 82H-22Q-31 82-32 74Z" fill="#B5522B"/><ellipse rx="40" ry="8" fill="#5E3416"/></g>
+            <g transform="translate(100 76)">
+              <path d="M-40 0H40L32 74Q31 82 22 82H-22Q-31 82-32 74Z" fill="#B5522B"/>
+              <path d="M-36 30H36L34 40H-34Z" fill="#8F3E1D"/>
+              <path d="M-31 10L-25 66" stroke="#E08A5C" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+              <ellipse rx="40" ry="8" fill="#5E3416"/><ellipse cy="1" rx="34" ry="5.5" fill="#A56A3A"/><ellipse cx="-10" cy="-1" rx="10" ry="1.8" fill="#D9A877" opacity=".7"/>
+              <path d="M-12 -10q-10-14 0-26q10-12 0-26M8 -10q-10-12 0-24q10-12 0-22M26 -8q-8-10 0-20" fill="none" stroke="#4F5B34" stroke-width="4" stroke-linecap="round" opacity=".38"/>
+            </g>
+          </svg>
+          <figcaption>Kulhad chai</figcaption>
+        </figure>
+
+        <figure class="tile">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Illustration of a bowl of misal pav with farsan on top and two buns on the side">
+            <defs>
+              <radialGradient id="gMis" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#66744A"/><stop offset="1" stop-color="#34401F"/></radialGradient>
+            </defs>
+            <rect width="200" height="200" fill="url(#gMis)"/>
+            <rect y="156" width="200" height="44" fill="#2F3820"/><path d="M0 156H200" stroke="#3E4A2A" stroke-width="3"/>
+            <ellipse cx="96" cy="164" rx="68" ry="8" fill="#000" opacity=".3"/>
+            <g transform="translate(-14 -4)">
+              <path d="M32 104Q32 160 100 160Q168 160 168 104Z" fill="#EFE5D0"/>
+              <path d="M32 122Q42 160 100 160Q158 160 168 122Q100 142 32 122Z" fill="#D9CBA9" opacity=".85"/>
+              <ellipse cx="100" cy="104" rx="68" ry="14" fill="#F6EEDD"/>
+              <ellipse cx="100" cy="105" rx="60" ry="10" fill="#C9532A"/><ellipse cx="100" cy="107" rx="54" ry="7.5" fill="#A83E1B"/>
+              <ellipse cx="80" cy="102" rx="14" ry="2.4" fill="#FFB070" opacity=".6"/>
+              <g fill="none" stroke="#E0B35A" stroke-width="3" stroke-linecap="round"><path d="M76 100q4-7 9 0"/><path d="M90 98q4-7 9 0"/><path d="M104 99q4-7 9 0"/><path d="M118 101q4-7 9 0"/><path d="M84 107q4-6 8 0"/><path d="M100 106q4-6 8 0"/><path d="M112 108q4-6 8 0"/></g>
+              <g fill="#9FB067"><circle cx="82" cy="104" r="2.4"/><circle cx="108" cy="102" r="2.4"/><circle cx="96" cy="109" r="2.2"/><circle cx="124" cy="106" r="2.2"/></g>
+              <circle cx="92" cy="104" r="6" fill="none" stroke="#EFE5D0" stroke-width="1.6"/>
+              <path d="M84 88q-6-9 0-17t0-14M104 88q-6-9 0-17t0-14M122 90q-6-8 0-15" fill="none" stroke="#EFE5D0" stroke-width="3" stroke-linecap="round" opacity=".42"/>
+            </g>
+            <ellipse cx="150" cy="170" rx="38" ry="7" fill="#EFE5D0"/>
+            <ellipse cx="138" cy="160" rx="22" ry="14" fill="#D9A877"/><ellipse cx="164" cy="162" rx="20" ry="13" fill="#CC9A68"/>
+            <path d="M126 156q10-7 22 0M153 158q9-6 20 0" fill="none" stroke="#EDCFA8" stroke-width="2.4" stroke-linecap="round" opacity=".8"/>
+          </svg>
+          <figcaption>Misal pav</figcaption>
+        </figure>
+
+        <figure class="tile">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Illustration of a vada pav on a paper wrap with a fried green chilli">
+            <defs>
+              <linearGradient id="gVada" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C45F34"/><stop offset="1" stop-color="#8F3E1D"/></linearGradient>
+              <radialGradient id="gSpot" cx=".5" cy=".42" r=".5"><stop offset="0" stop-color="#EFE5D0" stop-opacity=".35"/><stop offset="1" stop-color="#EFE5D0" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="200" height="200" fill="url(#gVada)"/><rect width="200" height="200" fill="url(#gSpot)"/>
+            <rect y="162" width="200" height="38" fill="#6B2F15" opacity=".8"/>
+            <ellipse cx="100" cy="170" rx="62" ry="7" fill="#3A1708" opacity=".4"/>
+            <path d="M42 150H158L150 174H50Z" fill="#EFE5D0"/><path d="M60 150L56 174M80 150L78 174M100 150V174M120 150L122 174M140 150L144 174" stroke="#B5522B" stroke-width="1.6" opacity=".45"/>
+            <ellipse cx="100" cy="146" rx="52" ry="18" fill="#D9A877"/><path d="M62 142q38 12 76 0" fill="none" stroke="#EDCFA8" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+            <ellipse cx="82" cy="70" rx="46" ry="23" transform="rotate(-16 82 70)" fill="#E3B98A"/>
+            <g fill="#F6EEDD"><circle cx="64" cy="62" r="1.8"/><circle cx="78" cy="56" r="1.8"/><circle cx="92" cy="60" r="1.8"/><circle cx="74" cy="70" r="1.8"/><circle cx="90" cy="72" r="1.8"/><circle cx="104" cy="66" r="1.8"/></g>
+            <circle cx="104" cy="116" r="31" fill="#D49A4A"/>
+            <g fill="#B97C30"><circle cx="92" cy="108" r="2.6"/><circle cx="110" cy="102" r="2.6"/><circle cx="118" cy="120" r="2.6"/><circle cx="98" cy="126" r="2.6"/><circle cx="84" cy="120" r="2.2"/><circle cx="116" cy="132" r="2.2"/></g>
+            <path d="M84 96q8-12 22-12" fill="none" stroke="#F0C98A" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+            <path d="M126 158Q158 150 168 128Q171 122 165 124Q152 146 122 152Z" fill="#7C8F45"/><path d="M165 124Q170 118 175 120" fill="none" stroke="#4F5B34" stroke-width="3" stroke-linecap="round"/>
+            <path d="M92 52q-6-9 0-17t0-14" fill="none" stroke="#EFE5D0" stroke-width="3" stroke-linecap="round" opacity=".4"/>
+          </svg>
+          <figcaption>Vada pav</figcaption>
+        </figure>
+
+        <figure class="tile">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Illustration of a tall glass of cold coffee with ice, cream and a striped straw">
+            <defs>
+              <linearGradient id="gCofBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3EAD7"/><stop offset="1" stop-color="#E2CFA8"/></linearGradient>
+              <linearGradient id="gCof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1E4C8"/><stop offset=".3" stop-color="#C79A6B"/><stop offset="1" stop-color="#5E3416"/></linearGradient>
+              <radialGradient id="gBk2"><stop offset="0" stop-color="#B5522B" stop-opacity=".3"/><stop offset="1" stop-color="#B5522B" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="200" height="200" fill="url(#gCofBg)"/>
+            <circle cx="40" cy="60" r="30" fill="url(#gBk2)"/><circle cx="166" cy="48" r="22" fill="url(#gBk2)"/><circle cx="162" cy="120" r="16" fill="url(#gBk2)"/>
+            <rect y="166" width="200" height="34" fill="#E4D3B1"/><path d="M0 166H200" stroke="#CDB88E" stroke-width="2"/>
+            <ellipse cx="100" cy="170" rx="38" ry="6" fill="#5E3416" opacity=".25"/>
+            <g transform="rotate(14 112 20)"><rect x="108" y="4" width="8" height="128" rx="3" fill="#B5522B"/><g fill="#EFE5D0"><rect x="108" y="22" width="8" height="6"/><rect x="108" y="42" width="8" height="6"/><rect x="108" y="62" width="8" height="6"/><rect x="108" y="82" width="8" height="6"/></g></g>
+            <path d="M66 56H134L128 160Q127.5 168 119 168H81Q72.5 168 72 160Z" fill="url(#gCof)"/>
+            <g fill="#EFE5D0" opacity=".5"><rect x="84" y="78" width="20" height="20" rx="4" transform="rotate(-10 94 88)"/><rect x="108" y="94" width="22" height="20" rx="4" transform="rotate(12 119 104)"/><rect x="88" y="118" width="20" height="18" rx="4" transform="rotate(6 98 127)"/></g>
+            <path d="M66 56H134L128 160Q127.5 168 119 168H81Q72.5 168 72 160Z" fill="none" stroke="#4F5B34" stroke-opacity=".3" stroke-width="2"/>
+            <path d="M77 64L81 156" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".4"/>
+            <ellipse cx="100" cy="54" rx="36" ry="12" fill="#FBF3E0"/>
+            <g fill="#FBF3E0"><circle cx="84" cy="44" r="12"/><circle cx="104" cy="38" r="14"/><circle cx="121" cy="46" r="11"/></g>
+            <path d="M74 50q14 10 28 0t28 2" fill="none" stroke="#4B2A17" stroke-width="3" stroke-linecap="round"/>
+            <g fill="#fff" opacity=".5"><circle cx="124" cy="110" r="2"/><circle cx="76" cy="132" r="1.8"/><circle cx="122" cy="140" r="1.8"/></g>
+          </svg>
+          <figcaption>Cold coffee</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="in">
+      <div class="head">
+        <h2>What's on the counter</h2>
+        <p>Everything is made to order. Ask for less sugar, more masala, or both.</p>
+      </div>
+      <div class="cols">
+        <div class="card">
+          <h3>Chai &amp; Coffee</h3>
+          <div class="item"><span class="n">Kulhad Chai<span class="tag">House pick</span></span><span class="p">&#8377;20</span><span class="d">Slow-boiled and poured into a clay cup</span></div>
+          <div class="item"><span class="n">Masala Chai</span><span class="p">&#8377;25</span><span class="d">Ginger, cardamom and a little pepper</span></div>
+          <div class="item"><span class="n">Cutting Chai</span><span class="p">&#8377;15</span><span class="d">Half a glass, full kick</span></div>
+          <div class="item"><span class="n">Filter Coffee</span><span class="p">&#8377;40</span><span class="d">Strong and frothy, South Indian style</span></div>
+          <div class="item"><span class="n">Cold Coffee</span><span class="p">&#8377;70</span><span class="d">Blended thick with a scoop of ice cream</span></div>
+        </div>
+        <div class="card">
+          <h3>Street Bites</h3>
+          <div class="item"><span class="n">Misal Pav<span class="tag">House pick</span></span><span class="p">&#8377;70</span><span class="d">Spicy sprout curry, farsan and soft pav</span></div>
+          <div class="item"><span class="n">Vada Pav</span><span class="p">&#8377;25</span><span class="d">Garlic chutney and a fried green chilli</span></div>
+          <div class="item"><span class="n">Maska Pav</span><span class="p">&#8377;35</span><span class="d">Buttery toasted bun, made for dunking</span></div>
+          <div class="item"><span class="n">Cheese Maggi</span><span class="p">&#8377;60</span><span class="d">Loaded with vegetables and melted cheese</span></div>
+          <div class="item"><span class="n">Peri Peri Fries</span><span class="p">&#8377;80</span><span class="d">Crisp, tossed in house masala</span></div>
+          <div class="item"><span class="n">Grilled Sandwich</span><span class="p">&#8377;60</span><span class="d">Veg, cheese and green chutney</span></div>
+        </div>
+        <div class="card">
+          <h3>Sweet &amp; Cool</h3>
+          <div class="item"><span class="n">Chocolate Brownie</span><span class="p">&#8377;80</span><span class="d">Warm, with hot fudge on the side</span></div>
+          <div class="item"><span class="n">Kulhad Falooda</span><span class="p">&#8377;90</span><span class="d">Rose, vermicelli, basil seeds and ice cream</span></div>
+          <div class="item"><span class="n">Lemon Mint Cooler</span><span class="p">&#8377;50</span><span class="d">Fresh lime, mint and a pinch of black salt</span></div>
+          <div class="item"><span class="n">Masala Soda</span><span class="p">&#8377;40</span><span class="d">Fizzy, tangy and gone in a minute</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <div class="in">
+      <h2>A nukkad is where the neighbourhood meets.</h2>
+      <p>It is the corner where you stop for a chai, share a plate of something hot, and stay an hour longer than planned. We brought that corner to Anand Nagar, with the same simple rule: good food, served fast, in a place that feels like yours.</p>
+      <div class="points">
+        <div class="point"><h3>Kulhad first</h3><p>Chai poured into clay cups, the way the street has always done it.</p></div>
+        <div class="point"><h3>Made to order</h3><p>Everything hot comes off the tawa or the stove when you ask for it.</p></div>
+        <div class="point"><h3>Open late</h3><p>Evenings are ours. Come after work, come after a movie, stay for the last cup.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="in">
+      <div class="box">
+        <h3>Find us</h3>
+        <div class="row"><span class="k">Address</span><span class="v">Anand Nagar, Nanded, Maharashtra</span></div>
+        <div class="row"><span class="k">Phone</span><span class="v" id="phone">+91 97638 44800</span><button class="copy" id="copyBtn" type="button">Copy</button></div>
+        <div class="row"><span class="k">WhatsApp</span><span class="v"><a href="https://wa.me/919763844800" target="_blank" rel="noopener">Message us on WhatsApp</a></span></div>
+        <div class="row"><span class="k">Instagram</span><span class="v"><a href="https://www.instagram.com/nukkadcafe26/" target="_blank" rel="noopener">@nukkadcafe26</a></span></div>
+        <div class="row"><span class="k">Map</span><span class="v"><a href="https://www.google.com/maps/search/?api=1&amp;query=Anand+Nagar+Nanded" target="_blank" rel="noopener">Open Anand Nagar in Google Maps</a></span></div>
+      </div>
+      <div class="box">
+        <h3>Opening hours</h3>
+        <div class="hours">Every day<br>4:00 PM &ndash; 11:30 PM<small>Walk in, grab a stool, order at the counter.</small></div>
+        <div class="status"><span class="dot" id="dot2"></span><span id="statusText2">Open daily</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="in">
+    <a class="logo" href="#top" aria-label="Nukkad Cafe, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="31" style="fill:var(--clay-bright)"/>
+        <path d="M26 21q-3-4 0-8t0-7M32 21q-3-4 0-9t0-8M38 21q-3-4 0-8t0-7" style="fill:none;stroke:#EFE5D0;stroke-width:2.6;stroke-linecap:round"/>
+        <path d="M16 28H48L43 48Q42.4 52 38 52H26Q21.6 52 21 48Z" style="fill:#EFE5D0"/>
+        <ellipse cx="32" cy="28" rx="16" ry="3.4" style="fill:#2F3820"/>
+        <path d="M18.4 38H45.6L45 42H19Z" style="fill:var(--clay-bright)"/>
+      </svg>
+      <span class="word"><b>Nukkad</b><span>Street Cafe</span></span>
+    </a>
+    <p>Anand Nagar, Nanded &middot; &copy; 2026 Nukkad Cafe</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Open / closed status in Indian Standard Time (hours: 4:00 PM to 11:30 PM daily)
+  function minutesIST() {
+    var parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
+    var h = 0, m = 0;
+    parts.forEach(function (p) {
+      if (p.type === 'hour') h = parseInt(p.value, 10) % 24;
+      if (p.type === 'minute') m = parseInt(p.value, 10);
+    });
+    return h * 60 + m;
+  }
+  try {
+    var mins = minutesIST();
+    var isOpen = mins >= 16 * 60 && mins < 23 * 60 + 30;
+    var msg = isOpen ? 'Open now, until 11:30 PM' : 'Closed now, opens at 4:00 PM';
+    ['statusText', 'statusText2'].forEach(function (id) { document.getElementById(id).textContent = msg; });
+    ['dot', 'dot2'].forEach(function (id) { document.getElementById(id).className = 'dot' + (isOpen ? ' open' : ''); });
+  } catch (e) {}
+
+  // Copy phone number
+  var btn = document.getElementById('copyBtn');
+  var phone = document.getElementById('phone');
+  function selectText() {
+    var range = document.createRange();
+    range.selectNodeContents(phone);
+    var sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+  function done() {
+    btn.textContent = 'Copied';
+    setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+  }
+  btn.addEventListener('click', function () {
+    var text = phone.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, selectText);
+    } else {
+      selectText();
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
